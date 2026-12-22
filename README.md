@@ -6,6 +6,10 @@
 [![Stable][pypi-status]][pypi-home]
 [![Format][pypi-format]][pypi-home]
 [![License][pypi-license]](LICENSE)
+[![DOI][zenodo-badge]][zenodo]
+
+[zenodo-badge]: https://zenodo.org/badge/DOI/10.5281/zenodo.25517498.svg
+[zenodo]: https://doi.org/10.5281/zenodo.25517498
 
 [build-status]: https://github.com/Kautenja/gym-tetris/actions/workflows/ci.yml/badge.svg?branch=master
 [ci-server]: https://github.com/Kautenja/gym-tetris/actions/workflows/ci.yml
@@ -160,6 +164,9 @@ for authenticated upload.
 
 Please cite `gym-tetris` if you use it in your research.
 
+Download [CITATION.bib](CITATION.bib) or use [CITATION.cff](CITATION.cff)
+for machine-readable metadata.
+
 ```tex
 @misc{gym-tetris,
   author = {Christian Kauten},
@@ -169,6 +176,9 @@ Please cite `gym-tetris` if you use it in your research.
   year = {2019},
 }
 ```
+
+The [Zenodo software archive][zenodo] links all releases under one DOI.
+For reproducibility, record the version or commit you used.
 
 ## References
 
