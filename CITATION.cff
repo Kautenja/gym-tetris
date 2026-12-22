@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: >-
+  Please cite the original 2019 software citation below and identify the
+  version or commit used in your research.
+type: software
+title: "Tetris (NES) for Gymnasium"
+abstract: >-
+  Gymnasium environments for NES Tetris use nes-py to expose A-type and B-type games with configurable rewards for score, cleared lines, and board height.
+authors:
+  - family-names: Kauten
+    given-names: Christian
+    affiliation: Arhythmetic Units
+    orcid: "https://orcid.org/0000-0002-5703-4696"
+repository-code: "https://github.com/Kautenja/gym-tetris"
+version: "4.0.0"
+date-released: "2026-05-18"
+license-url: "https://github.com/Kautenja/gym-tetris/blob/master/LICENSE"
+keywords:
+  - Tetris
+  - Nintendo Entertainment System
+  - reinforcement learning
+  - Gymnasium
+  - Python
+preferred-citation:
+  type: software
+  title: "Tetris (NES) for Gymnasium"
+  authors:
+    - family-names: Kauten
+      given-names: Christian
+      affiliation: Arhythmetic Units
+      orcid: "https://orcid.org/0000-0002-5703-4696"
+  publisher:
+    name: GitHub
+  year: 2019
+  url: "https://github.com/Kautenja/gym-tetris"

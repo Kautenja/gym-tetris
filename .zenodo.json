@@ -1,0 +1,21 @@
+{
+  "title": "Tetris (NES) for Gymnasium",
+  "upload_type": "software",
+  "description": "Gymnasium environments for NES Tetris use nes-py to expose A-type and B-type games with configurable rewards for score, cleared lines, and board height. The repository license limits use to educational purposes. No rights to third-party game content are granted.",
+  "creators": [
+    {
+      "name": "Kauten, Christian",
+      "affiliation": "Arhythmetic Units",
+      "orcid": "0000-0002-5703-4696"
+    }
+  ],
+  "license": "other-closed",
+  "keywords": [
+    "Tetris",
+    "Nintendo Entertainment System",
+    "reinforcement learning",
+    "Gymnasium",
+    "Python"
+  ],
+  "language": "eng"
+}
